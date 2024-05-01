@@ -3,8 +3,8 @@
 | 1 | Visitar post | Como usuario puedo visitar un post. |
 | 2 | Visitar página | Como usuario puedo visitar una página.| 
 | 3 | Login admin | Como administrador puedo realizar login en el sitio. |
-| 4 | Publicarpost | Como administrador puedo publicar un nuevo post. |
-| 5 | Publicarpágina | Como administrador puedo publicar una nueva página. | 
+| 4 | Publicar post | Como administrador puedo publicar un nuevo post. |
+| 5 | Publicar página | Como administrador puedo publicar una nueva página. | 
 | 6 | Listar posts | Como administrador puedo listar los posts creados. |
 | 7 | Listar páginas | Como administrador puedo listar las páginas creadas. |
 | 8 | Actualizar post | Como administrador puedo actualizar los posts. |
