@@ -15,3 +15,5 @@
 | 13 | Asociar tag | Como administrador puedo asociar un tag a una publicación. |
 | 14 | Programar Post | Como adminsitrador puedo programar la publicación de un post. |
 | 14 | Programar Página| Como adminsitrador puedo programar la publicación de una página. |
+| 15 | Borrar Post | Como administrador puedo borrar un post. |
+| 16 | Borrar página | Como administrador puedo borrar una página.|
