@@ -3,9 +3,15 @@
 | 1 | Visitar post | Como usuario puedo visitar un post. |
 | 2 | Visitar página | Como usuario puedo visitar una página.| 
 | 3 | Login admin | Como administrador puedo realizar login en el sitio. |
-| 4 | Crear post | Como administrador puedo crear un nuevo post. |
-| 5 | Crear página | Como administrador puedo crear una nueva página. | 
+| 4 | Publicarpost | Como administrador puedo publicar un nuevo post. |
+| 5 | Publicarpágina | Como administrador puedo publicar una nueva página. | 
 | 6 | Listar posts | Como administrador puedo listar los posts creados. |
 | 7 | Listar páginas | Como administrador puedo listar las páginas creadas. |
 | 8 | Actualizar post | Como administrador puedo actualizar los posts. |
 | 9 | Actualizar páginas | Como administrador puedo actualizar las páginas.|
+| 10 | Buscar posts por tags| Como usuario puedo consultar los posts por sus tags.|
+| 11 | Buscar posts por autor | Como usuario puedo consultar los posts por sus autores. |
+| 12 | Crear Tags | Como administrador puedo crear un nuego tag. |
+| 13 | Asociar tag | Como administrador puedo asociar un tag a una publicación. |
+| 14 | Programar Post | Como adminsitrador puedo programar la publicación de un post. |
+| 14 | Programar Página| Como adminsitrador puedo programar la publicación de una página. |
