@@ -23,4 +23,4 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 [Funcionalidades](Funcionalidades)
 
 ## Listado de escenarios
-[Escenarios de prueba]()
+[Escenarios de prueba](Escenarios-de-pruebas)
