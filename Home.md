@@ -20,7 +20,7 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 |Versión del buscador| 123.0.6312.106 (Build oficial) (64 bits)|
 
 ## Listado de funcionalidades
-[Funcionalidades]()
+[Funcionalidades](Funcionalidades)
 
 ## Listado de escenarios
 [Escenarios de prueba]()
