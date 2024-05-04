@@ -5,5 +5,5 @@
 | 3 | Validación página tags | Como administrador creo un tag y como usuario me visito la página de los tags. | Login admin - Crear Tag - Visitar página |
 | 4 | Validación publicación post (administrador) | Como administrador creo un post y este se agrega a la lista de posts publicados | Login admin - Asociar tag  - Publicar Post - listar post |
 | 5 | Validación publicación página (administrador) | Como administrador creo un página y este se agrega a la lista de páginas publicadas| Login admin - Asociar tag  - Publicar página- listarpágina|
-| 6 | Validación mensaje de error en creación de un tag con más de 500 caracteres en la descripción | Como administrador quiero que cuando un usuario intente crear un tag con más de 500 caracteres en la descripción, arroje un mensaje que anuncie que no es posible poner más de 500 caracteres en la descripción | Login admin - Crear tags  - Guardar un tag - Ver el listado de tags |
+| 6 | Validación mensaje de error en creación de un tag con más de 500 caracteres en la descripción | Como administrador quiero que cuando un usuario intente crear un tag con más de 500 caracteres en la descripción, arroje un mensaje que anuncie que no es posible poner más de 500 caracteres en la descripción y sin guardar volver al listado de tags | Login admin - Crear tags  - Guardar un tag - Ver el listado de tags |
 
