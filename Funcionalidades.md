@@ -11,7 +11,7 @@
 | 9 | Actualizar páginas | Como administrador puedo actualizar las páginas.|
 | 10 | Buscar posts por tags| Como usuario puedo consultar los posts por sus tags.|
 | 11 | Buscar posts por autor | Como usuario puedo consultar los posts por sus autores. |
-| 12 | Crear Tags | Como administrador puedo crear un nuevo tag. |
+| 12 | Crear tags | Como administrador puedo crear un nuevo tag. |
 | 13 | Asociar tag | Como administrador puedo asociar un tag a una publicación. |
 | 14 | Programar Post | Como administrador puedo programar la publicación de un post. |
 | 14 | Programar Página| Como administrador puedo programar la publicación de una página. |
