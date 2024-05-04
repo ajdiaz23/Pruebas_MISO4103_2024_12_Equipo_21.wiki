@@ -17,3 +17,5 @@
 | 14 | Programar Página| Como adminsitrador puedo programar la publicación de una página. |
 | 15 | Borrar Post | Como administrador puedo borrar un post. |
 | 16 | Borrar página | Como administrador puedo borrar una página.|
+| 17 | Guardar un tag | Como administrador guardar un tag. |
+| 18 | Ver el listado de tags | Como administrador puedo ver el listado de tags.|
