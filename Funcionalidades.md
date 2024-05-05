@@ -22,3 +22,4 @@
 | 19 | Crear un draft | Como administrador puedo crear un draft.|
 | 20 | Ver el listado de drafts | Como administrador puedo ver el listado de drafts.|
 | 21 | Programar un post | Como administrador puedo programar un post.|
+| 22 | Ver el listado de posts | Como administrador puedo ver el listado de posts.|
