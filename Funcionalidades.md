@@ -19,3 +19,4 @@
 | 16 | Borrar página | Como administrador puedo borrar una página.|
 | 17 | Guardar un tag | Como administrador guardar un tag. |
 | 18 | Ver el listado de tags | Como administrador puedo ver el listado de tags.|
+| 19 | Ver el listado de drafts | Como administrador puedo ver el listado de drafts.|
