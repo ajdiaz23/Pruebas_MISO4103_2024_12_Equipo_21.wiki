@@ -4,11 +4,14 @@
 
 |Pros|
 |-|
-| |
+| Compatible con varios navegadores, lo que permite realizar pruebas en una amplia gama de entornos. 
+La integración con Cucumber, realmente facilita la escritura de las pruebas y las hace entendibles no solo para los testers, sino para todos los stakeholders.|
 
 |Contras|
 |-|
-| |
+| Se requiere de un tiempo considerable para entender y manejar la herramienta con destreza.
+No permite correr las pruebas una tras otra, los que hace que al correrse todas al tiempo terminen fallando. 
+Los resultados que arroja en la terminal no son amigables y es un poco complicado hacer trazabilidad a las fallas durante la construcción de las pruebas. |
 
 ## Cypress
 
@@ -23,5 +26,5 @@ Los resultados que arroja en la terminal son resumidos, organizados y fácil de 
 
 |Contras|
 |-|
-| Se requiere de bastante tiempo para manejarlo con destreza. 
+| Se requiere de bastante tiempo para manejar la herramienta con destreza. 
 Solo es compatible con Chrome y Chromium. |
