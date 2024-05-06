@@ -10,3 +10,8 @@
 | 8 | Validación de eliminar un draft | Como administrador quiero poder eliminar un draft creado | Login admin - Crear post  - Borrar post - Ver el listado de drafts |
 | 9 | Validación de crear un Post Scheduled | Como administrador quiero poder programar un post | Login admin - Crear post  - Programar un post - Ver el listado de posts |
 | 10 | Validación de reprogramar un Post Scheduled | Como administrador quiero poder reprogramar un post programado | Login admin - Crear post  - Programar un post - Ver el listado de posts - Reprogramar un post programado |
+| 11 | Validación actualizar un post| Como administrador quiero poder modificar un post creado| Login admin - Posts - Seleccionar un post - modificar el post|
+| 12 | Validación actualizar una página | Como administrador quiero poder modificar una página creada | Login admin - Pages - Seleccionar una Página - Modificar la página |
+| 13 | Validación de actualizar un Tag | Como administrador quiero poder modificar un Tag creado| Login admin - Tags - Seleccionar un tag- Modificar el Tag|
+| 14 | Validación de actualizar un usuario | Como administrador quiero poder modificar un usuario creado| Login admin - Staff - Seleccionar un usuario - modificar el usuario |
+| 15 | Validación eliminar un Post| Como administrador quiero poder eliminar un post creado| Login admin - Posts - Seleccionar un Post - Eliminar el Post|
