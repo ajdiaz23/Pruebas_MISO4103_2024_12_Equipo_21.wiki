@@ -1,5 +1,3 @@
-# Comparativo entre las herramientas
-
 ## Kraken
 
 |Pros|
