@@ -25,3 +25,6 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 
 ## Listado de escenarios
 [Escenarios de prueba](Escenarios-de-pruebas)
+
+## Comparativo
+[Comparativo entre las herramientas](Comparativo-entre-las-herramientas)
