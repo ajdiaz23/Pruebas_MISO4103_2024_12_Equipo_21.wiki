@@ -10,7 +10,8 @@ La integración con Cucumber, realmente facilita la escritura de las pruebas y l
 | Se requiere de un tiempo considerable para entender y manejar la herramienta con destreza.
 No permite correr las pruebas una tras otra, los que hace que al correrse todas al tiempo terminen fallando. 
 Los resultados que arroja en la terminal no son amigables y es un poco complicado hacer trazabilidad a las fallas durante la construcción de las pruebas. No cuenta con documentación tan extensa. 
-Complicada para instalar y correr a la primera.|
+Complicada para instalar y correr a la primera.
+No es fácil saber cuál prueba se está ejecutando cuando se corre más de una prueba a la vez. |
 
 ## Cypress
 
