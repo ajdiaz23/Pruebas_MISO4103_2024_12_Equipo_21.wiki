@@ -15,7 +15,7 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 |---------|----------|
 |Nombre aplicación | Ghost |
 | Ubicación aplicación | https://ghost-miso41032202412-equipo21.azurewebsites.net/ |
-|Versión de la aplicación| 5.82.0|
+|Versión de la aplicación| 3.42.9|
 |Sistema operativo| Windows 11|
 |Buscador| Google Chrome|
 |Versión del buscador| 123.0.6312.106 (Build oficial) (64 bits)|
