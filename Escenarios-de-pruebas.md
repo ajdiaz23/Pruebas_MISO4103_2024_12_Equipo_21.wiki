@@ -16,7 +16,7 @@
 | 14 | Validación de actualizar un usuario | Como administrador quiero poder modificar un usuario creado| Login admin - Staff - Seleccionar un usuario - modificar el usuario |
 | 15 | Validación eliminar un Post| Como administrador quiero poder eliminar un post creado| Login admin - Posts - Seleccionar un Post - Eliminar el Post|
 | 16 | Validación de creación y eliminación de un post| Como administrador quiero poder iniciar sesion, crear una publicacion y publicar un nuevo post| Login admin - Posts - crear Post - Publicar Post|
-| 17 | CREAR UNO NUEVO| Como administrador quiero poder eliminar un post creado| Login admin - Posts - Seleccionar un Post - Eliminar el Post|
+| 17 | Validacion de creacion, asignacion y eliminacion de tag en post | Como administrador quiero poder crear, asignar y eliminar tags en un post| Login admin - Posts - crear Post - crear Tags - escoger Post - escoger Tags - eliminar Tags|
 | 18 | Validación de inyección de codigo | Como administrador quiero poder realizar inyección de codigo en la pagina principal de GHOST | Login admin - code injection - implementar codigo para la pagina - Guardar codigo inyectado - pagina principal con codigo |
 | 19 | Validación de cambio de configuracion de sitio GHOST | Como administrador quiero poder realizar cambios en la pagina principal de GHOST | Login admin - General settings - title & description - Save settings - pagina principal con cambio |
 | 20 | Validación de crear y eliminar post y usuario | Como administrador quiero poder crear un post y un usuario y eliminarlos | Login admin - Posts - crear Post - Eliminar el Post - Pagina Staff - crear invitación miembro - eliminar invitación miembro |
