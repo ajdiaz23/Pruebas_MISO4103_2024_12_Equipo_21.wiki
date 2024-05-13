@@ -70,8 +70,10 @@ Solo es compatible con Chrome y Chromium. |
 
 |Contras|
 |-|
-|  |
-||
-||
+| De acuerdo a los PROS, que esta herramienta ofrece una configuración sencilla, pues en la parte de configuración de escenarios, reglas de comparación y otros parametros, conlleva su complejidad ya que puede requerir un tiempo prolongado y esfuerzo con una curva de aprendizaje fuerte para lograr resultados precisos.|
+|Al momento de utilizar la herramienta con altos recursos de imágenes y variedad de escenarios de prueba, puede llegar a consumir recursos significativos de hardware y tiempo de ejecución.|
+|La actualización constante de imágenes de de referencia puede necesitarse para mantener la precisión de las pruebas. Esto suele darse en entornos donde la interfaz de usuario está en constante cambio.|
+|Existe uan complejidad de mantenimiento cuando existan proectos de gran numero de pruebas de R. Este mantenimiento sobre todo en imagenes de referencia, la configuración y la resolución de problemas puede volverse complejos y consumir recursos adicionales. Por lo tanto, es necesario en proyectos grandes, tener en cuenta el conocimiento en esta herramienta para este tipo de manejo.|
+
 
 
