@@ -52,8 +52,9 @@ Solo es compatible con Chrome y Chromium. |
 |Contras|
 |-|
 | El enfoque que lleva que es basado en imagenes puede no ser adecuada para todas las aplicaciones, especialmente si contienen contenido dinamico o generativo, eso podría producir una probabilidad alta de diferencia a la hora de comparar. |
-|Configurar kraken y su integracion con otras herramientas se vuelve un poco complejo  a comparación con cypress|
-| Revisando claramente la herramienta para darle mantenimiento continuo requiere tiempo y recursos significativos para asegurar confiabilidad y eficacia para las pruebas de los escenarios|
+|El rendimiento de Resemble JS cuando conlleva grandes conjuntos de imagenes puede descender.|
+| Existen limitaciones en compatibilidad con algunos navegadores. Esto podría afectar la efectividad de probabilidad de comparación en diferentes aplicaciones.|
+| El manejo de imágenes  de referencia cuando conlleva un gran numero de pruebas de RV  se vuelve complejo y asi mismo el consumo de recursos adicionales. |
 
 
 
