@@ -44,19 +44,14 @@ Solo es compatible con Chrome y Chromium. |
 
 |Pros|
 |-|
-| Compatible con varios navegadores, lo que permite realizar pruebas en una amplia gama de entornos. 
-La integración con Cucumber, realmente facilita la escritura de las pruebas y las hace entendibles no solo para los testers, sino para todos los stakeholders.|
-| Esta herramienta ofrece flexibilidad en la escritura y organizacion de las pruebas utilizando el elenguaje Ghirken.|
-| Lo bueno tambien, esta herramientas se puede conectar o integrar con tecnologias modernas como lo es con Selenium WebDriver que facilida realizar las pruebas en un amplia variedad de plataformas y navegadores.|
-| Kraken genera reportes detallados y legibles que facilitan la comprension de los resultados de las pruebas y la identificación de problemas.|
+| Esta herramienta ofrece comparación precisa de imagenes. Permite identificar y detectar hasta diferencias mas sutiles y cambios por pixel enter dos imagenes.|
+| Con buen conocimiento es fácil de integrar con otras herramientas como lo fue con cypress, eso permite facilitar su uso en proyectos existentes.|
+| Contiene opciones de configuración flexible para ajustar la sensibilidad de la comparación y muchos mas parametros según la necesidad.|
+| Proporciona una retroalimentación visual de generación de reporte por HTML que se vuelve clara al resaltar diferencias encontradas entre las imagenes, lo que facilita la identificación y resolución de problemas.|
 
 |Contras|
 |-|
-| Se requiere de un tiempo considerable para entender y manejar la herramienta con destreza.
-No permite correr las pruebas una tras otra, los que hace que al correrse todas al tiempo terminen fallando. 
-Los resultados que arroja en la terminal no son amigables y es un poco complicado hacer trazabilidad a las fallas durante la construcción de las pruebas. No cuenta con documentación tan extensa. 
-Complicada para instalar y correr a la primera.
-No es fácil saber cuál prueba se está ejecutando cuando se corre más de una prueba a la vez. |
+| El enfoque que lleva que es basado en imagenes puede no ser adecuada para todas las aplicaciones, especialmente si contienen contenido dinamico o generativo, eso podría producir una probabilidad alta de diferencia a la hora de comparar. |
 |Configurar kraken y su integracion con otras herramientas se vuelve un poco complejo  a comparación con cypress|
 | Revisando claramente la herramienta para darle mantenimiento continuo requiere tiempo y recursos significativos para asegurar confiabilidad y eficacia para las pruebas de los escenarios|
 
