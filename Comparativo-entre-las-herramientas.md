@@ -63,10 +63,10 @@ Solo es compatible con Chrome y Chromium. |
 
 |Pros|
 |-|
-| |
-| |
-| |
-||
+| Ofrece una características avanzadas, como pruebas de regresión visual, pruebas de referencia y generación de informes detallados.|
+| Su configuración inicial es relativamente simple y fácil de entender.|
+| Puede integrarse con herramientas de pruebas, lo que facilita su uso.|
+| Proporciona una retroalimetnación visual muy intuitiva que permite visualizar fácilmente las diferencias entre las imágenes arrojando datos específicos de los resultados de las pruebas.|
 
 |Contras|
 |-|
