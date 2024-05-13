@@ -68,7 +68,7 @@ Solo es compatible con Chrome y Chromium. |
 | Puede integrarse con herramientas de pruebas, lo que facilita su uso.|
 | Proporciona una retroalimetnación visual muy intuitiva que permite visualizar fácilmente las diferencias entre las imágenes arrojando datos específicos de los resultados de las pruebas.|
 | Esta herramienta ofrece una configuración sencilla y tambien una interfaz facil de usar. Esto hace que exista una curva de aprendizaje agil para un equipo de desarrollo.|
-| Proporciona informes detalladaso sobre las diferencias encontradas entre las imagenes de referencias y las imagenes de prueba, esto hace que se facilite la identificacipon de problemas con un tipo de metrica numerica y la resolución de problemas.|
+| Proporciona informes detallados sobre las diferencias encontradas entre las imagenes de referencias y las imagenes de prueba, esto hace que se facilite la identificacipon de problemas con un tipo de metrica numerica y la resolución de problemas.|
 | Esta herramienta permite ejecutar pruebas de RV en diferentes entornos como navegadores y dispositivos, esto hace que su cobertura sea amplia y con mayor confianza en la estabilidad de la palicación.|
 |Navegando un poco mas sobre la herramienta, existen experiencias con Backstop JS en el que mencionan la facilidad de integración con herramientas de integración continua (IC) y de igual manera con github o sistemas de control de versiones, esto hace que se facilite la incorporación de pruebas de RV en pipelines y lograr así una validación constante del aspecto visual de la aplicación.|
 
