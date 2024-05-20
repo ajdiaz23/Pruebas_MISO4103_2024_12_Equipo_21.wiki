@@ -28,3 +28,6 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 
 ## Comparativo
 [Comparativo entre las herramientas](Comparativo-entre-las-herramientas)
+
+## Descripción de la estrategia de Data pool 
+[Descripción detalle de estrategias](Estrategias Data Pool)
