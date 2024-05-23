@@ -29,5 +29,8 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 ## Comparativo
 [Comparativo entre las herramientas](Comparativo-entre-las-herramientas)
 
+## Incidentes 
+[Incidentes](Incidentes)
+
 ## Descripción de la estrategia de Data pool 
 [Estrategias‐Data‐Pool](Estrategias‐Data‐Pool)
