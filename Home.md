@@ -35,5 +35,5 @@ En este apartado se describen las caracterísiticas importantes de las pruebas, 
 ## Descripción de la estrategia de Data pool 
 [Estrategias‐Data‐Pool](Estrategias‐Data‐Pool)
 
-##Retrospectiva
+## Retrospectiva
 https://miro.com/app/board/uXjVKDOZS_c=/?share_link_id=405529326964
